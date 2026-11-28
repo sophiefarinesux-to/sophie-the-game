@@ -677,13 +677,13 @@
     $("#bubble").hidden = true;
     $("#tooltip").hidden = true;
     $("#dialog").hidden = false;
-    $("#dlg-close").focus();
+    $("#dlg-close").focus({ preventScroll: true });
     if (first && found.size === total) setTimeout(() => say(C.outro, 7000), 400);
   }
   function closeDialog() {
     $("#dialog").hidden = true;
     if (cat.paused) { cat.paused = false; cat.wait = 3; }
-    if (lastFocus) lastFocus.focus();
+    if (lastFocus) lastFocus.focus({ preventScroll: true });
   }
   $("#dlg-close").addEventListener("click", closeDialog);
   $("#dialog").addEventListener("click", (e) => { if (e.target.id === "dialog") closeDialog(); });
