@@ -10,13 +10,12 @@ Walk around my pixel studio and click on objects to discover my projects, proces
 | 🐈 Patapouf | My cat, wandering around the studio |
 | 🖼️ Photo | Me! (drop a photo at `assets/me.jpg`) |
 | 🗺️ Map poster (back wall) | France, Tallinn, Toronto: the 3 countries I've lived in |
-| 💻 Laptop | Projects |
+| 💻 Laptop | What I'm learning |
 | 📚 Bookshelf | Skills & tools |
 | ⛵ Sailboat | My hobby: sailing small boats |
 | 📖 Book | My favourite writer, Bernard Werber, plus a review |
 | 🛋️ Couch | My story |
 | ☕ Coffee machine | Fun facts (and a coffee refill) |
-| 🌱 Plant | What I'm learning |
 | ✍️ Guestbook | Visitors leave feedback on my portfolio |
 | ☎️ Phone | Contact |
 

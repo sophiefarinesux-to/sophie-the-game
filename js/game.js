@@ -215,15 +215,6 @@
       },
     },
     {
-      id: "plant", x: 4.15, y: 0.15, w: 0.6, d: 0.6, h: 30, z: 0, stand: [4, 1],
-      draw() {
-        box(4.2, 0.2, 0.5, 0.5, 9, 0, "#c8643c");
-        box(4.1, 0.1, 0.7, 0.7, 9, 9, "#3f9b48");
-        box(4.22, 0.22, 0.46, 0.46, 9, 18, "#58b85f");
-        box(4.33, 0.33, 0.24, 0.24, 5, 27, "#7ad27f");
-      },
-    },
-    {
       id: "coffee", x: 7.6, y: 0.05, w: 2.35, d: 0.9, h: 36, z: 0, stand: [8, 1],
       draw() {
         box(7.6, 0.05, 2.35, 0.9, 18, 0, "#fff6ec");
@@ -807,7 +798,7 @@
 
   // ── Boring mode (plain, accessible version of the same content) ──
   function buildBoring() {
-    const order = ["photo", "toronto", "couch", "map", "desk", "shelf", "boat", "book", "plant", "cat", "coffee", "guestbook", "phone"];
+    const order = ["photo", "toronto", "couch", "map", "desk", "shelf", "boat", "book", "cat", "coffee", "guestbook", "phone"];
     $("#boring-content").innerHTML = order
       .map((id) => `<section class="b-sec"><h2>${C.items[id].title}</h2>${bodyFor(id)}</section>`)
       .join("");

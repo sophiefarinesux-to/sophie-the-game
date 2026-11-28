@@ -81,12 +81,12 @@ window.SOPHIE_CONTENT = {
     },
 
     desk: {
-      label: "Projects",
-      title: "Projects",
+      label: "Learning",
+      title: "Currently learning",
       body: `
-        <ul class="links">
-          <li><a href="https://github.com/sophiefarinesux-to/ux-audit-agent" target="_blank" rel="noopener">UX Audit Agent <span>→</span></a></li>
-          <li><a href="https://github.com/sophiefarinesux-to/mortgage-calculator" target="_blank" rel="noopener">Mortgage Calculator <span>→</span></a></li>
+        <p class="lead">Currently learning</p>
+        <ul class="tags">
+          <li>Building in GitHub</li><li>VS Code</li><li>Leveraging AI in my work</li>
         </ul>`,
     },
 
@@ -127,12 +127,6 @@ window.SOPHIE_CONTENT = {
       label: "Coffee",
       title: "Fun fact",
       body: `<p class="lead">Bonjour ! Je parle français aussi.</p>`,
-    },
-
-    plant: {
-      label: "Learning",
-      title: "Currently learning",
-      body: `<p class="lead"><mark class="todo">What you're learning</mark></p>`,
     },
 
     phone: { label: "Contact", title: "Contact", body: "__CONTACT__" },
