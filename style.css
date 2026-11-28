@@ -112,7 +112,3 @@ body[data-mode="boring"] { background: #fff; }
 .b-sec { border-top: 1px solid #eee; padding: 16px 0; }
 .b-sec h2 { font-size: 16px; margin: 0 0 8px; }
 .b-sec .book, .b-sec .links { text-align: left; }
-
-/* ── guestbook (Typeform) ── */
-.card.wide { width: min(560px, 100%); padding: 36px 12px 12px; }
-.typeform { display: block; width: 100%; height: min(460px, 65vh); border: 0; border-radius: 10px; }

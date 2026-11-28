@@ -29,7 +29,7 @@ A plain, accessible version (add `?mode=boring` to the URL) shows the same conte
 All the text lives in [`js/content.js`](js/content.js). Placeholders are wrapped in `<mark class="todo">`, so search for `todo`.
 
 ## Guestbook setup
-The guestbook shows a Typeform inside the card. Set its public URL in `feedback.typeform` in `js/content.js`, and make sure the form is published in Typeform.
+The guestbook can send entries straight to your inbox with [Formspree](https://formspree.io) (free plan). Create a form, copy its URL (`https://formspree.io/f/...`) and paste it into `feedback.formspree` in `js/content.js`. If you leave it empty, the guestbook opens an email to `links.email` instead.
 
 ## Running locally
 No build step. Open `index.html` in a browser, or run:
