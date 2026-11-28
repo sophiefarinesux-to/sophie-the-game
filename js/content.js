@@ -60,7 +60,7 @@ window.SOPHIE_CONTENT = {
         <div class="book">
           <div class="cover" aria-hidden="true"><span>B. Werber</span></div>
           <div>
-            <p class="lead"><mark class="todo">Book title</mark></p>
+            <p class="lead">Empire of the Ants</p>
             <p class="muted">Bernard Werber, my favourite writer</p>
             <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
             <p><mark class="todo">One-line review</mark></p>
@@ -101,12 +101,6 @@ window.SOPHIE_CONTENT = {
         </ul>`,
     },
 
-    whiteboard: {
-      label: "Process",
-      title: "How I work",
-      body: `<p class="flow">Discover → Define → Design → Test → Iterate</p>`,
-    },
-
     couch: {
       label: "About",
       title: "About me",
@@ -116,7 +110,7 @@ window.SOPHIE_CONTENT = {
     coffee: {
       label: "Coffee",
       title: "Fun fact",
-      body: `<p class="lead"><mark class="todo">A fun fact</mark></p>`,
+      body: `<p class="lead">Bonjour ! Je parle français aussi.</p>`,
     },
 
     plant: {

@@ -9,11 +9,10 @@ Walk around my pixel studio and click on objects to discover my projects, proces
 | --- | --- |
 | 🐈 Patapouf | My cat, wandering around the studio |
 | 🖼️ Photo | Me! (drop a photo at `assets/me.jpg`) |
-| 🗺️ Map poster | France, Tallinn, Toronto: the 3 countries I've lived in |
+| 🗺️ Map poster (back wall) | France, Tallinn, Toronto: the 3 countries I've lived in |
 | 💻 Laptop | Projects |
 | 📚 Bookshelf | Skills & tools |
 | 📖 Book | My favourite writer, Bernard Werber, plus a review |
-| 🖍️ Whiteboard | My design process |
 | 🛋️ Couch | My story |
 | ☕ Coffee machine | Fun facts (and a coffee refill) |
 | 🌱 Plant | What I'm learning |

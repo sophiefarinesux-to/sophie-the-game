@@ -118,6 +118,15 @@
     box(0.08, 2.15, 0.2, 0.2, 5, 33.5, "#f6efe2");
     box(0.05, 2.12, 0.26, 0.26, 3, 38.5, "#7cc576");
 
+    // little framed pictures above the couch
+    quadX(0.01, 6.3, 7.1, 34, 50, "#d9a36b", "rgba(96,58,42,.9)");
+    quadX(0.02, 6.38, 7.02, 36, 48, "#fbe3d6");
+    quadX(0.03, 6.5, 6.9, 37, 42, "#8fc9b0");
+    quadX(0.03, 6.6, 6.8, 42, 45, "#f2c14e");
+    quadX(0.01, 7.4, 8.1, 38, 52, "#fffaf0", "rgba(96,58,42,.9)");
+    quadX(0.02, 7.47, 8.03, 40, 50, "#f5adb7");
+    quadX(0.03, 7.6, 7.9, 42, 47, "#ec98a4");
+
     // clock on the right wall
     quadY(0.01, 3.55, 3.95, 44, 54, "#ffffff", "#6b4a2e");
     quadY(0.02, 3.73, 3.77, 49, 53, "#333");
@@ -215,22 +224,6 @@
       },
     },
     {
-      id: "whiteboard", x: 5, y: 0, w: 2.2, d: 0.12, h: 30, z: 24, stand: [6, 1], wall: true,
-      draw() {
-        quadY(0.02, 5, 7.2, 24, 56, "#9aa0a6");
-        quadY(0.03, 5.08, 7.12, 26, 54, "#fbfbf7");
-        quadY(0.04, 5.2, 5.5, 45, 51, "#ffd84d");
-        quadY(0.04, 5.65, 5.95, 45, 51, "#ff9ecb");
-        quadY(0.04, 6.1, 6.4, 45, 51, "#8fe3a0");
-        quadY(0.04, 6.55, 6.85, 45, 51, "#9ecbff");
-        ctx.strokeStyle = "#3a6fd8"; ctx.lineWidth = 1; ctx.beginPath();
-        const pts = [[5.25, 30], [5.6, 34], [5.9, 32], [6.3, 38], [6.65, 36], [7, 41]];
-        pts.forEach(([x, z], i) => { const [sx, sy] = iso(x, 0.04, z); i ? ctx.lineTo(sx, sy) : ctx.moveTo(sx, sy); });
-        ctx.stroke();
-        box(5.1, 0.03, 2, 0.14, 1.5, 24, "#80868b");                  // marker tray
-      },
-    },
-    {
       id: "coffee", x: 7.6, y: 0.05, w: 2.35, d: 0.9, h: 36, z: 0, stand: [8, 1],
       draw() {
         box(7.6, 0.05, 2.35, 0.9, 18, 0, "#fff6ec");
@@ -311,20 +304,19 @@
       draw() {},
     },
     {
-      // map poster: Toronto, France, Tallinn
-      id: "map", x: 0, y: 6.1, w: 0.1, d: 2.2, h: 30, z: 26, stand: [2, 8], wall: true,
+      // map poster on the back wall: Toronto, France, Tallinn
+      id: "map", x: 5, y: 0, w: 2.2, d: 0.12, h: 30, z: 26, stand: [6, 1], wall: true,
       draw() {
-        quadX(0.01, 6.1, 8.3, 26, 56, "#fffdf6", "#c9c2ad");
-        quadX(0.02, 6.2, 8.2, 28, 54, "#7ec8e3");
-        quadX(0.03, 6.25, 6.95, 32, 52, "#7cc576");                    // North America
-        quadX(0.03, 6.3, 6.75, 30, 33, "#7cc576");
-        quadX(0.03, 7.05, 7.3, 47, 53, "#e9f2f5");                     // Greenland
-        quadX(0.03, 7.45, 8.15, 34, 52, "#7cc576");                    // Europe
-        quadX(0.04, 7.6, 7.75, 36, 39, "#64ad5e");
-        // pins
-        [[6.75, 40], [7.6, 41], [7.95, 48]].forEach(([y, z]) => {
-          quadX(0.05, y - 0.05, y + 0.05, z, z + 4, "#e53935");
-          quadX(0.06, y - 0.02, y + 0.02, z + 2, z + 3, "#fff");
+        quadY(0.01, 5.0, 7.2, 26, 56, "#fffdf6", "rgba(96,58,42,.9)");
+        quadY(0.02, 5.1, 7.1, 28, 54, "#7ec8e3");
+        quadY(0.03, 5.15, 5.85, 32, 52, "#7cc576");                    // North America
+        quadY(0.03, 5.2, 5.65, 30, 33, "#7cc576");
+        quadY(0.03, 5.95, 6.2, 47, 53, "#e9f2f5");                     // Greenland
+        quadY(0.03, 6.35, 7.05, 34, 52, "#7cc576");                    // Europe
+        quadY(0.04, 6.5, 6.65, 36, 39, "#64ad5e");
+        [[5.65, 40], [6.5, 41], [6.85, 48]].forEach(([x, z]) => {
+          quadY(0.05, x - 0.05, x + 0.05, z, z + 4, "#e53935");
+          quadY(0.06, x - 0.02, x + 0.02, z + 2, z + 3, "#fff");
         });
       },
     },
@@ -802,7 +794,7 @@
 
   // ── Boring mode (plain, accessible version of the same content) ──
   function buildBoring() {
-    const order = ["photo", "toronto", "couch", "map", "desk", "whiteboard", "shelf", "book", "plant", "cat", "coffee", "guestbook", "phone"];
+    const order = ["photo", "toronto", "couch", "map", "desk", "shelf", "book", "plant", "cat", "coffee", "guestbook", "phone"];
     $("#boring-content").innerHTML = order
       .map((id) => `<section class="b-sec"><h2>${C.items[id].title}</h2>${bodyFor(id)}</section>`)
       .join("");
