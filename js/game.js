@@ -595,7 +595,7 @@
     if (L.linkedin) rows.push(`<a class="btn" href="${L.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`);
     if (L.cv) rows.push(`<a class="btn" href="${L.cv}" target="_blank" rel="noopener">CV</a>`);
     rows.push(`<a class="btn" href="${L.github}" target="_blank" rel="noopener">GitHub</a>`);
-    const missing = !L.email || !L.linkedin ? `<p><mark class="todo">email + LinkedIn</mark></p>` : "";
+    const missing = "";
     return `<div class="btn-row">${rows.join("")}</div>${missing}`;
   }
   // little SVG map of the North Atlantic with a pin per place
@@ -654,7 +654,7 @@
       location.href = `mailto:${C.links.email}?subject=${encodeURIComponent("Feedback on your portfolio")}&body=${encodeURIComponent(body)}`;
       status.textContent = "Opening your email app…";
     } else {
-      status.innerHTML = '<mark class="todo">not connected yet</mark>';
+      status.textContent = "Sorry, this isn't available right now.";
     }
   }
   function bindForms(root) {

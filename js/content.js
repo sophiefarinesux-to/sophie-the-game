@@ -1,6 +1,5 @@
 // ─────────────────────────────────────────────────────────────
 //  EDIT ME!  Everything players read in the game lives here.
-//  Placeholders are wrapped in <mark class="todo">…</mark>.
 //  Keep it short: one or two lines per object.
 // ─────────────────────────────────────────────────────────────
 window.SOPHIE_CONTENT = {
@@ -40,7 +39,7 @@ window.SOPHIE_CONTENT = {
       body: `
         <figure class="photo">
           <img src="assets/me.jpg" alt="Photo of Sophie"
-               onerror="this.parentNode.innerHTML='<mark class=todo>assets/me.jpg</mark>'">
+               onerror="this.parentNode.remove()">
         </figure>
         <p class="lead">Hi, I'm Sophie. Senior Product Designer in Toronto.</p>`,
     },
@@ -120,7 +119,7 @@ window.SOPHIE_CONTENT = {
     couch: {
       label: "About",
       title: "About me",
-      body: `<p class="lead"><mark class="todo">One sentence about you</mark></p>`,
+      body: `<p class="lead">I connect people with products through well-crafted design.</p><p class="muted">6+ years in UX, based in Toronto.</p>`,
     },
 
     coffee: {
