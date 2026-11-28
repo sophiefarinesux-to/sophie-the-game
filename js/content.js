@@ -14,7 +14,7 @@ window.SOPHIE_CONTENT = {
   links: {
     github: "https://github.com/sophiefarinesux-to",
     linkedin: "https://www.linkedin.com/in/sophiefarines",
-    email: "",    // TODO: hello@yourdomain.com
+    email: "sophiefarines.ux@gmail.com",
     cv: "",       // TODO: link to your CV (PDF)
   },
 
@@ -63,7 +63,6 @@ window.SOPHIE_CONTENT = {
             <p class="lead">Empire of the Ants</p>
             <p class="muted">Bernard Werber, my favourite writer</p>
             <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
-            <p><mark class="todo">One-line review</mark></p>
           </div>
         </div>`,
     },
