@@ -1,6 +1,6 @@
 # 🪴 Sophie's Studio
 
-A tiny 90s-style isometric game about me, Sophie, a UX designer in Toronto.
+A tiny 90s-style isometric game about me, Sophie, a Senior Product Designer in Toronto.
 Walk around my pixel studio and click on objects to discover my projects, process and story.
 
 **▶ Play:** https://sophiefarinesux-to.github.io/sophie-the-game/

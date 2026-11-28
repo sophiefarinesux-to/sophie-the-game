@@ -5,7 +5,7 @@
 // ─────────────────────────────────────────────────────────────
 window.SOPHIE_CONTENT = {
   name: "Sophie",
-  role: "UX Designer",
+  role: "Senior Product Designer",
   city: "Toronto",
 
   intro: "Hi! I'm Sophie",
@@ -42,7 +42,7 @@ window.SOPHIE_CONTENT = {
           <img src="assets/me.jpg" alt="Photo of Sophie"
                onerror="this.parentNode.innerHTML='<mark class=todo>assets/me.jpg</mark>'">
         </figure>
-        <p class="lead">Hi, I'm Sophie. UX designer in Toronto.</p>`,
+        <p class="lead">Hi, I'm Sophie. Senior Product Designer in Toronto.</p>`,
     },
 
     toronto: {
