@@ -14,13 +14,13 @@ window.SOPHIE_CONTENT = {
   links: {
     github: "https://github.com/sophiefarinesux-to",
     linkedin: "https://www.linkedin.com/in/sophiefarines",
-    email: "sophiefarines.ux@gmail.com",
+    email: "",
     cv: "",       // TODO: link to your CV (PDF)
   },
 
-  // Guestbook: paste a free Formspree form URL (https://formspree.io/f/xxxx)
-  // to receive entries by email. Empty = falls back to links.email.
-  feedback: { formspree: "" },
+  // Guestbook: the Typeform shown inside the guestbook card
+  // (it must be published in Typeform to be visible).
+  feedback: { typeform: "https://form.typeform.com/to/t34Fmxd2" },
 
   // Patapouf's fur
   catColors: { fur: "#f0a04b", stripes: "#c8742a", belly: "#ffe3c2" },

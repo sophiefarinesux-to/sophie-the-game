@@ -615,12 +615,8 @@
   }
 
   function guestbookHtml() {
-    return `<p class="lead">${C.items.guestbook.intro}</p>
-      <form class="gb" novalidate>
-        <textarea name="message" rows="3" maxlength="1500" aria-label="Your feedback" placeholder="A few words…" required></textarea>
-        <input name="name" maxlength="80" autocomplete="name" aria-label="Your name (optional)" placeholder="Name (optional)">
-        <div class="gb-foot"><button class="btn" type="submit">Send</button><span class="gb-status" role="status"></span></div>
-      </form>`;
+    const url = (C.feedback && C.feedback.typeform) || "";
+    return `<iframe class="typeform" src="${url}?typeform-embed=embed-widget" title="Guestbook" allow="microphone; camera; autoplay; encrypted-media;" loading="lazy"></iframe>`;
   }
 
   async function sendFeedback(form) {
@@ -668,6 +664,7 @@
     found.add(id);
     lastFocus = document.activeElement;
     $("#dialog .card").setAttribute("aria-label", data.title);
+    $("#dialog .card").classList.toggle("wide", id === "guestbook");
     $("#dlg-body").innerHTML = bodyFor(id);
     bindForms($("#dlg-body"));
     $("#bubble").hidden = true;
