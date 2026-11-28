@@ -12,6 +12,7 @@ Walk around my pixel studio and click on objects to discover my projects, proces
 | 🗺️ Map poster (back wall) | France, Tallinn, Toronto: the 3 countries I've lived in |
 | 💻 Laptop | Projects |
 | 📚 Bookshelf | Skills & tools |
+| ⛵ Sailboat | My hobby: sailing small boats |
 | 📖 Book | My favourite writer, Bernard Werber, plus a review |
 | 🛋️ Couch | My story |
 | ☕ Coffee machine | Fun facts (and a coffee refill) |

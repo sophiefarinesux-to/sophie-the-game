@@ -94,10 +94,27 @@ window.SOPHIE_CONTENT = {
       label: "Skills",
       title: "Skills",
       body: `
+        <p class="group">Design</p>
         <ul class="tags">
-          <li>User research</li><li>Usability testing</li><li>UX audits</li>
-          <li>Prototyping</li><li>Figma</li><li>Design systems</li>
+          <li>Journey mapping</li><li>User flows</li><li>Wireframes</li><li>UI design</li>
+          <li>Information architecture</li><li>Prototyping</li><li>Design systems</li><li>Accessibility</li>
+        </ul>
+        <p class="group">Research</p>
+        <ul class="tags">
+          <li>Usability studies</li><li>User interviews</li><li>Competitive analysis</li>
+          <li>A/B testing</li><li>Product analytics</li>
+        </ul>
+        <p class="group">AI &amp; tools</p>
+        <ul class="tags">
+          <li>AI features</li><li>AI prototyping</li><li>Claude Code</li>
+          <li>Figma</li><li>Mixpanel</li><li>Maze</li>
         </ul>`,
+    },
+
+    boat: {
+      label: "Sailing",
+      title: "Sailing",
+      body: `<p class="lead">My hobby: sailing small boats.</p>`,
     },
 
     couch: {

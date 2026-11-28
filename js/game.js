@@ -253,6 +253,19 @@
       },
     },
     {
+      // little model sailboat on top of the bookshelf (Sophie's hobby)
+      id: "boat", x: 0.15, y: 3.1, w: 0.55, d: 0.8, h: 24, z: 64, stand: [1, 4],
+      draw() {
+        box(0.3, 3.35, 0.25, 0.3, 2, 64, "#d9a36b");                   // stand
+        box(0.25, 3.15, 0.35, 0.7, 3, 66, "#fffaf0");                  // hull
+        box(0.25, 3.15, 0.35, 0.7, 1, 66, "#4a7fc1");
+        box(0.4, 3.47, 0.04, 0.04, 18, 69, "#6b4a2e");                 // mast
+        poly([iso(0.42, 3.53, 70), iso(0.42, 3.85, 70), iso(0.42, 3.53, 86)], "#ffffff", "rgba(96,58,42,.9)");
+        poly([iso(0.42, 3.43, 70), iso(0.42, 3.2, 70), iso(0.42, 3.43, 83)], "#f5adb7", "rgba(96,58,42,.9)");
+        quadX(0.43, 3.47, 3.6, 86, 88, "#e85d75");                      // flag
+      },
+    },
+    {
       id: "couch", x: 0.05, y: 5.85, w: 0.95, d: 2.9, h: 22, z: 0, stand: [1, 8],
       draw() {
         box(0.05, 6, 0.3, 2.6, 20, 0, "#ec98a4");
@@ -794,7 +807,7 @@
 
   // ── Boring mode (plain, accessible version of the same content) ──
   function buildBoring() {
-    const order = ["photo", "toronto", "couch", "map", "desk", "shelf", "book", "plant", "cat", "coffee", "guestbook", "phone"];
+    const order = ["photo", "toronto", "couch", "map", "desk", "shelf", "boat", "book", "plant", "cat", "coffee", "guestbook", "phone"];
     $("#boring-content").innerHTML = order
       .map((id) => `<section class="b-sec"><h2>${C.items[id].title}</h2>${bodyFor(id)}</section>`)
       .join("");

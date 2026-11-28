@@ -112,3 +112,6 @@ body[data-mode="boring"] { background: #fff; }
 .b-sec { border-top: 1px solid #eee; padding: 16px 0; }
 .b-sec h2 { font-size: 16px; margin: 0 0 8px; }
 .b-sec .book, .b-sec .links { text-align: left; }
+
+.group { font-size: 13px; color: var(--muted); text-transform: none; margin: 10px 0 6px !important; }
+.group:first-child { margin-top: 0 !important; }
